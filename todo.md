@@ -14,6 +14,8 @@ AI Usage?
 1. [SQLite Architecture](https://sqlite.org/arch.html)
 2. [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests)
 3. [Go By Example](https://gobyexample.com/)
+4. [SQL query planner](https://sqlite.org/optoverview.html)
+5. [Implemting SQLite on my own](https://cstack.github.io/db_tutorial/)
 
 
 library < 1 MB, it means you can run the database engine with <1 MB executable, database can be as large as required.
